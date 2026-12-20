@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#180b10">
+  <meta name="description" content="A little story, a lifetime of love. Join us for our wedding celebration.">
+  <title>Our Wedding — A Story in Motion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Italianno&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Back to top"><span id="brandInitials">A · S</span><small>THE WEDDING CELEBRATION</small></a>
+    <a class="header-link" href="#rsvp">RSVP <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <video class="hero-media" id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="">
+        <source id="heroWebm" type="video/webm">
+        <source id="heroMp4" type="video/mp4">
+      </video>
+      <div class="hero-image-fallback" id="heroFallback"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A LITTLE STORY · A LIFETIME OF LOVE</p>
+        <p class="hero-pretitle">Together with our families</p>
+        <h1 id="heroTitle"><span id="nameOne">Alex</span><i>&</i><span id="nameTwo">Sofia</span></h1>
+        <p class="hero-subtitle">invite you to celebrate the beginning<br>of our forever</p>
+        <div class="hero-date"><span id="heroDate">18 · JULY · 2027</span><b></b><span id="heroLocation">GENEVA, SWITZERLAND</span></div>
+        <a class="discover-link" href="#firstDance"><span class="discover-icon">↓</span> DISCOVER OUR STORY</a>
+      </div>
+      <span class="hero-index">01 / THE BEGINNING</span>
+      <span class="hero-side-note">MADE WITH LOVE</span>
+    </section>
+
+    <section class="intro section-pad">
+      <p class="eyebrow dark">A DAY TO REMEMBER</p>
+      <p class="intro-line">Some stories are written in the stars.<br><em>Ours brought us here.</em></p>
+      <p class="intro-copy">We found something beautiful in each other, and now we'd love to celebrate it with the people who make our lives brighter. Save the date and join us for a day filled with love, laughter and dancing.</p>
+      <div class="signature" id="signature">Alex & Sofia</div>
+    </section>
+
+    <section class="dance-section" id="firstDance">
+      <div class="dance-copy">
+        <p class="eyebrow">A MOMENT MADE FOR TWO</p>
+        <h2>And then,<br><em>our first dance.</em></h2>
+        <p>A little glimpse of the magic we're saving for the dance floor.</p>
+      </div>
+      <div class="dance-frame">
+        <video id="danceVideo" class="dance-video" muted loop playsinline controls preload="metadata" poster="">
+          <source id="danceWebm" type="video/webm">
+          <source id="danceMp4" type="video/mp4">
+        </video>
+        <div class="dance-placeholder" id="danceFallback">
+          <span class="placeholder-ornament">✳</span>
+          <span class="placeholder-title">Our first dance</span>
+          <span class="placeholder-caption">THE FILM WILL BE HERE</span>
+        </div>
+        <span class="frame-caption">A MEMORY IN MOTION <i>✦</i></span>
+      </div>
+    </section>
+
+    <section class="date-section section-pad" id="theDate">
+      <p class="eyebrow dark">PLEASE SAVE THE DATE</p>
+      <h2>The day we've<br><em>been dreaming of.</em></h2>
+      <div class="date-lockup"><span id="dateDay">18</span><div><b id="dateMonth">JULY</b><small id="dateYear">2027</small></div></div>
+      <div class="countdown" aria-label="Countdown to the wedding">
+        <div><b id="days">000</b><span>DAYS</span></div><i>:</i><div><b id="hours">00</b><span>HOURS</span></div><i>:</i><div><b id="minutes">00</b><span>MINUTES</span></div>
+      </div>
+      <p class="countdown-note">EVERY MOMENT BRINGS US CLOSER</p>
+    </section>
+
+    <section class="schedule-section section-pad">
+      <div class="section-heading"><div><p class="eyebrow">THE CELEBRATION</p><h2>One beautiful day,<br><em>every little moment.</em></h2></div><span class="section-number">02</span></div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="venues-section section-pad">
+      <p class="eyebrow">WHERE TO JOIN US</p>
+      <h2>Meet us<br><em>somewhere lovely.</em></h2>
+      <div class="venue-grid">
+        <article class="venue-card"><span class="venue-count">01 / THE CEREMONY</span><span class="venue-flourish">✳</span><h3 id="ceremonyTime">Saturday · 16:00</h3><p id="ceremonyPlace">The Rose Garden<br>Geneva, Switzerland</p><a id="ceremonyMap" href="https://maps.google.com/?q=Geneva+Switzerland" target="_blank" rel="noreferrer">FIND THE WAY ↗</a></article>
+        <article class="venue-card"><span class="venue-count">02 / THE CELEBRATION</span><span class="venue-flourish">✳</span><h3 id="partyTime">Saturday · 18:00</h3><p id="partyPlace">Villa Lumière<br>Geneva, Switzerland</p><a id="partyMap" href="https://maps.google.com/?q=Geneva+Switzerland" target="_blank" rel="noreferrer">FIND THE WAY ↗</a></article>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow dark">LITTLE MOMENTS, FOREVER</p><h2>Our story in<br><em>beautiful frames.</em></h2></div><span class="section-number">03</span></div>
+      <div class="gallery-grid" id="galleryGrid"><div class="gallery-empty"><span>✳</span><p>THE PHOTO STORY WILL LIVE HERE</p></div></div>
+    </section>
+
+    <section class="rsvp-section section-pad" id="rsvp">
+      <p class="eyebrow">A PLACE IS SAVED FOR YOU</p>
+      <h2>Will you<br><em>be with us?</em></h2>
+      <p class="rsvp-intro">Kindly reply by <strong id="rsvpDeadline">1 June 2027</strong>. Your presence would mean everything.</p>
+      <form id="rsvpForm">
+        <label for="guestName">YOUR NAME</label><input id="guestName" name="name" autocomplete="name" placeholder="Your full name" required maxlength="80">
+        <label for="guestEmail">EMAIL ADDRESS</label><input id="guestEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="120">
+        <label for="attendance">WILL YOU JOIN US?</label><select id="attendance" name="attendance"><option value="yes">Joyfully accepts</option><option value="no">Regretfully declines</option></select>
+        <label for="guestCount">NUMBER OF GUESTS</label><select id="guestCount" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        <label for="guestMessage">A LITTLE NOTE <span>(OPTIONAL)</span></label><textarea id="guestMessage" name="message" rows="3" maxlength="500" placeholder="Send us a little love…"></textarea>
+        <button class="submit-button" type="submit">SEND YOUR REPLY <span>↗</span></button>
+        <p class="form-note" id="formNote" role="status">Your reply will open in your email app.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-ornament">✳</span><p>WITH LOVE, ALWAYS.</p><h2 id="footerNames">ALEX <i>&</i> SOFIA</h2><span id="footerDate">18 · JULY · 2027</span>
+    <button id="shareButton" type="button">SHARE OUR INVITATION ↗</button>
+    <small>MADE FOR THE MOMENTS THAT MATTER</small>
+  </footer>
+</body>
+</html>
