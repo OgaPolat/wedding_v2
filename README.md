@@ -16,18 +16,17 @@ This is a dependency-free static prototype:
 2. Open `index.html` in a browser, or run a local static server (for example `python3 -m http.server 8000`).
 3. Open `http://localhost:8000`.
 
-## Add licensed video
-Edit `config.js`:
-- `heroVideo`: optional MP4/WebM URL for the opening background.
-- `danceVideo`: optional MP4/WebM URL for the first-dance scene.
-- `heroPoster` and `dancePoster`: poster images shown before playback and when video is unavailable.
+## Add the selected first-dance video
+The V2 config is now wired to these relative asset paths:
+- `assets/first-dance.mp4` — 1920×1080 H.264 MP4, 11.52 seconds.
+- `assets/first-dance-poster.jpg` — poster frame extracted from the clip.
 
-Use footage you own or have permission to publish. Prefer a 1080p H.264 MP4 for broad compatibility; provide WebM as an optional alternative if available. Keep the first-dance clip short and naturally loopable. Avoid placing large raw videos in Git; use a proper media host or object storage for production.
+Copy both files into an `assets/` folder at the repository root. Until those files are present, the existing video fallback artwork will show. The same short clip is configured for the cinematic hero and the dedicated first-dance section. For production, consider hosting larger media on object storage rather than Git LFS or large Git blobs.
 
-The repository intentionally starts with empty video URLs rather than hotlinking unlicensed stock footage.
+The selected clip is from Pexels by SuperEVG. Check the current Pexels licence/attribution guidance before public release.
 
 ## Personalize
-Edit `config.js` to set names, date, RSVP deadline, locations, schedule, RSVP email and gallery items. The supplied values are clearly marked demo content.
+Edit `config.js` to set names, date, RSVP deadline, locations, schedule, RSVP email and gallery items. The supplied couple/location values are demo content.
 
 ## RSVP
 The static prototype validates the form and opens a prefilled email using `mailto:`. This does not store guest responses. A production RSVP system should use a server-side endpoint or Supabase with appropriate access controls; never put service-role keys in browser code.
